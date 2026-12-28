@@ -6,7 +6,7 @@
     {
       "name": "formblatt",
       "source": "./",
-      "description": "Ask about your Formblatt tables, and add and change rows."
+      "description": "Ask about your Formblatt tables, add and change rows, and create new tables."
     }
   ]
 }

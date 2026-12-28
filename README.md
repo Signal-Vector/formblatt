@@ -77,12 +77,15 @@ If yours does not work, [tell us which one it is](#help).
 | `get_row` | Reads one row, with the names of the rows it links to | Read |
 | `create_rows` | Adds up to 50 rows at a time | Write |
 | `update_rows` | Changes up to 50 rows at a time | Write |
+| `create_project` | Creates a project with its tables and columns | Create |
+| `create_table` | Adds a table to a project | Create |
+| `create_columns` | Adds columns to a table | Create |
 
-**It cannot** delete rows, change columns, invite people or touch your plan. There are no tools for that.
+**It cannot** delete anything, change or rename the tables and columns you have, invite people or touch your plan. There are no tools for that.
 
 ## Security
 
-**You choose what it opens.** One workspace, or one project in it. Read is chosen at first; writing is up to you.
+**You choose what it opens.** One workspace, or one project in it. Read is chosen at first. Writing is up to you, and so is creating, which only owners of a workspace can allow.
 
 **It never does more than you can.** If you can only view a table, so can your assistant. This is checked on every request.
 
