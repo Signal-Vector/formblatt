@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "formblatt": {
+      "type": "streamable-http",
+      "url": "https://formblatt.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://formblatt.com/oauth/authorize",
+            "tokenUrl": "https://formblatt.com/oauth/token",
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
+    }
+  }
+}

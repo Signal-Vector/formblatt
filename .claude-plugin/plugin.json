@@ -1,0 +1,13 @@
+{
+  "name": "formblatt",
+  "version": "1.0.0",
+  "description": "Ask about your Formblatt tables, and add and change rows.",
+  "author": {
+    "name": "SignalVector",
+    "url": "https://formblatt.com"
+  },
+  "homepage": "https://formblatt.com",
+  "repository": "https://github.com/Signal-Vector/formblatt",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://formblatt.com/privacy/"
+}

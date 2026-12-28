@@ -1,0 +1,12 @@
+{
+  "name": "formblatt",
+  "description": "Formblatt for Claude Code",
+  "owner": { "name": "SignalVector" },
+  "plugins": [
+    {
+      "name": "formblatt",
+      "source": "./",
+      "description": "Ask about your Formblatt tables, and add and change rows."
+    }
+  ]
+}
