@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.1
+
+The pictures in the README are written in Markdown, as the Claude directory asks for. The connection and the skill are the same.
+
 ## 1.1.0
 
 Assistants can create projects, tables and columns, if you allow it.

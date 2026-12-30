@@ -1,4 +1,4 @@
-<a href="https://formblatt.com"><img src="assets/header.png" alt="Formblatt. Your tables, in your assistant. Address: https://formblatt.com/mcp. Sign in with your account, no key. Opens one workspace, to read." width="880"></a>
+[![Formblatt. Your tables, in your assistant. Address: https://formblatt.com/mcp. Sign in with your account, no key. Opens one workspace, to read.](assets/header.png)](https://formblatt.com)
 
 [Formblatt](https://formblatt.com) keeps orders, contacts and projects in linked tables that a team edits at once.
 Connect it to Claude, ChatGPT or your editor, and ask about your tables in your own words.
@@ -7,7 +7,7 @@ Connect it to Claude, ChatGPT or your editor, and ask about your tables in your 
 
 ## For example
 
-<img src="assets/example.png" alt="Example. You ask: which shipments are held, and what do they weigh? Your assistant reads the table Shipments and finds two rows: SH-4821 with 1,240 kg and SH-4809 with 300 kg." width="880">
+![Example. You ask: which shipments are held, and what do they weigh? Your assistant reads the table Shipments and finds two rows: SH-4821 with 1,240 kg and SH-4809 with 300 kg.](assets/example.png)
 
 The data is invented. More to try:
 
