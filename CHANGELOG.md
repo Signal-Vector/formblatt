@@ -1,16 +1,20 @@
 # Changes
 
+## 1.1.4
+
+The steps to connect Claude Code and other products are in the guide on formblatt.com. The connection and the skill are the same.
+
 ## 1.1.3
 
-The README has only text. The connection and the skill are the same.
+The introduction has only text. The connection and the skill are the same.
 
 ## 1.1.2
 
-`mcp.json` has only the address of the connection. Products find out by themselves how to sign in.
+The connection for Codex and ChatGPT has only the address. Products find out by themselves how to sign in.
 
 ## 1.1.1
 
-The pictures in the README are written in Markdown, as the Claude directory asks for. The connection and the skill are the same.
+The pictures in the introduction are written in another way. The connection and the skill are the same.
 
 ## 1.1.0
 

@@ -19,55 +19,21 @@ The data is invented. More to try:
 
 ## Connect
 
-You need a [Formblatt account](https://formblatt.com). The free plan is enough. There is nothing to install or run, and no key to copy.
+You need a [Formblatt account](https://formblatt.com). The free plan is enough. Nothing runs on your computer, and there is no key to copy:
+you sign in with your account.
 
-### Claude, on the web and desktop
+The address is **https://formblatt.com/mcp**
 
-Add a custom connector under **Settings, Connectors**, with this address:
+| Product | How to connect |
+|:--|:--|
+| Claude, on the web and desktop | Under **Settings, Connectors**, add a custom connector with the address |
+| Claude Code | [Two lines in our guide](https://formblatt.com/docs/assistants/#claude-code) |
+| ChatGPT | Add the address as a connector |
+| Codex | Add this repository, then choose Formblatt in the ChatGPT desktop app |
+| Other products | [What they need, in our guide](https://formblatt.com/docs/assistants/#others) |
 
-```
-https://formblatt.com/mcp
-```
-
-### Claude Code
-
-The connection and the skill together:
-
-```sh
-claude plugin marketplace add Signal-Vector/formblatt
-claude plugin install formblatt@formblatt
-```
-
-Or only the connection:
-
-```sh
-claude mcp add --transport http formblatt https://formblatt.com/mcp
-```
-
-Then type `/mcp` to sign in.
-
-### ChatGPT and Codex
-
-In ChatGPT, add the address above as a connector. For Codex, add this repository, then install Formblatt in the ChatGPT desktop app:
-
-```sh
-codex plugin marketplace add Signal-Vector/formblatt
-```
-
-### Other products
-
-Any product that speaks [MCP](https://modelcontextprotocol.io) over HTTP and signs in with a Client ID Metadata Document, as its
-documentation will say. Products that register themselves do not work yet:
-
-```json
-{
-  "mcpServers": {
-    "formblatt": { "url": "https://formblatt.com/mcp" }
-  }
-}
-```
-
-If yours does not work, [tell us which one it is](#help).
+Any product works that speaks [MCP](https://modelcontextprotocol.io) over HTTP and signs in with a Client ID Metadata Document, as its
+documentation will say. Products that register themselves do not work yet. If yours does not work, [tell us which one it is](#help).
 
 ## What it can do
 
@@ -99,21 +65,17 @@ assistant, under the terms you have with them.
 
 **Check before you allow.** Signing in starts at `https://formblatt.com`, and leads to Google or Apple only if you choose them. Neither we nor your assistant will ask for your password in a chat.
 
-> [!IMPORTANT]
-> Assistants can be misled by text that they read, also by text in a table. If other people can write in your tables, keep the
+> **Important:** Assistants can be misled by text that they read, also by text in a table. If other people can write in your tables, keep the
 > connection on Read, or look at each change before you allow it.
 
-Found a problem? Please report it privately: [SECURITY.md](SECURITY.md).
+Found a problem? Please [report it privately](https://github.com/Signal-Vector/formblatt/security/advisories/new).
 
 ## What is in this repository
 
-| File | What it is |
-|:--|:--|
-| [`skills/formblatt`](skills/formblatt/SKILL.md) | The skill: how an assistant should work with your tables. Two minutes to read, and no code |
-| [`.claude-plugin`](.claude-plugin), [`.mcp.json`](.mcp.json) | The package for Claude Code |
-| [`plugin.json`](plugin.json), [`mcp.json`](mcp.json) | The package for Codex and ChatGPT |
+- **[The skill](skills/formblatt/SKILL.md):** how an assistant should work with your tables. Two minutes to read, and no code.
+- **The connection:** only the address above, once for Claude Code and once for Codex and ChatGPT.
 
-The server is part of Formblatt and runs at formblatt.com. Its code is not here.
+There are no scripts and no programs here. The server is part of Formblatt and runs at formblatt.com. Its code is not here.
 
 **Writing a program instead?** Use the [API](https://formblatt.com/docs/api/), with a key of its own.
 
@@ -124,4 +86,4 @@ The server is part of Formblatt and runs at formblatt.com. Its code is not here.
 
 ---
 
-Made by SignalVector, who run [formblatt.com](https://formblatt.com) · [Privacy](https://formblatt.com/privacy/) · [Terms](https://formblatt.com/terms/) · [MIT licence](LICENSE), except for the name and logo
+Made by SignalVector, who run [formblatt.com](https://formblatt.com) · [Privacy](https://formblatt.com/privacy/) · [Terms](https://formblatt.com/terms/) · MIT licence, except for the name and logo
