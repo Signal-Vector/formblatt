@@ -1,4 +1,4 @@
-[![Formblatt. Your tables, in your assistant. Address: https://formblatt.com/mcp. Sign in with your account, no key. Opens one workspace, to read.](assets/header.png)](https://formblatt.com)
+# Formblatt: your tables, in your assistant
 
 [Formblatt](https://formblatt.com) keeps orders, contacts and projects in linked tables that a team edits at once.
 Connect it to Claude, ChatGPT or your editor, and ask about your tables in your own words.
@@ -7,7 +7,9 @@ Connect it to Claude, ChatGPT or your editor, and ask about your tables in your 
 
 ## For example
 
-![Example. You ask: which shipments are held, and what do they weigh? Your assistant reads the table Shipments and finds two rows: SH-4821 with 1,240 kg and SH-4809 with 300 kg.](assets/example.png)
+> **You:** Which shipments are held, and what do they weigh?
+>
+> **Your assistant** reads the table Shipments and finds two: SH-4821 with 1,240 kg, and SH-4809 with 300 kg.
 
 The data is invented. More to try:
 
