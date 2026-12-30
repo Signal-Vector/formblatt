@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.2
+
+`mcp.json` has only the address of the connection. Products find out by themselves how to sign in.
+
 ## 1.1.1
 
 The pictures in the README are written in Markdown, as the Claude directory asks for. The connection and the skill are the same.
